@@ -6,29 +6,29 @@
 /*   By: mrojouan <mrojouan@student.42.fr>          +#+  +:+       +#+        */
 /*                                                +#+#+#+#+#+   +#+           */
 /*   Created: 2025/10/24 18:12:04 by mrojouan          #+#    #+#             */
-/*   Updated: 2025/10/25 16:23:40 by mrojouan         ###   ########.fr       */
+/*   Updated: 2025/10/29 12:38:47 by mrojouan         ###   ########.fr       */
 /*                                                                            */
 /* ************************************************************************** */
 
 #include "ft_printf.h"
 
-static int	ft_putnbr_hex(unsigned long nbr, char c)
-{
-	int		count;
-	char	*base;
-	char	*base_m;
+// static int	ft_putnbr_hex(unsigned long nbr, char c)
+// {
+// 	int		count;
+// 	char	*base;
+// 	char	*base_m;
 
-	count = 0;
-	base = "0123456789abcdef";
-	base_m = "0123456789ABCDEF";
-	if (nbr >= 16)
-		count += ft_putnbr_hex(nbr / 16, c);
-	if (c == 'x')
-		write(1, &base[nbr % 16], 1);
-	else if (c == 'X')
-		write(1, &base_m[nbr % 16], 1);
-	return (count + 1);
-}
+// 	count = 0;
+// 	base = "0123456789abcdef";
+// 	base_m = "0123456789ABCDEF";
+// 	if (nbr >= 16)
+// 		count += ft_putnbr_hex(nbr / 16, c);
+// 	if (c == 'x')
+// 		write(1, &base[nbr % 16], 1);
+// 	else if (c == 'X')
+// 		write(1, &base_m[nbr % 16], 1);
+// 	return (count + 1);
+// }
 
 static int	ft_print_pointer(void *ptr)
 {
